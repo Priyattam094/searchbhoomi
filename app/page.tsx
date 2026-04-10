@@ -1,65 +1,67 @@
-import Image from "next/image";
+import FeaturedProperties from "@/components/home/FeaturedProperties";
+import HowItWorks from "@/components/home/HowItWorks";
+import LocationSpotlight from "@/components/home/LocationSpotlight";
+import RecentListings from "@/components/home/RecentListings";
+import Testimonials from "@/components/home/Testimonials";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="flex flex-col min-h-screen">
+      
+      {/* Hero Section */}
+      <section className="bg-primary text-white py-24 px-4 relative overflow-hidden">
+        {/* Subtle background pattern/gradient */}
+        <div className="absolute inset-0 bg-gradient-to-r from-primary-dark to-primary opacity-90 mix-blend-multiply"></div>
+        <div className="max-w-7xl mx-auto text-center relative z-10">
+          <h1 className="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight leading-tight">Find Your Perfect Property <br className="hidden md:block" /> Without the Hassle</h1>
+          <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-3xl mx-auto leading-relaxed">Explore thousands of verified plots, villas, flats, and rentals with directly connected owners across India.</p>
+          <div className="flex justify-center gap-4 flex-wrap">
+            <button className="bg-accent text-foreground font-bold px-8 py-4 rounded-xl hover:bg-accent-dark transition-all shadow-lg shadow-accent/20 hover:-translate-y-1">Browse Properties</button>
+            <button className="bg-white/10 backdrop-blur border border-white/30 text-white font-bold px-8 py-4 rounded-xl hover:bg-white/20 transition-all hover:-translate-y-1">List For Free</button>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* Quick Search Section */}
+      <section className="bg-background pb-16 px-4">
+        <div className="max-w-5xl mx-auto bg-white p-4 md:p-6 rounded-2xl shadow-xl -mt-16 md:-mt-20 relative z-20 border border-border">
+           <form className="flex flex-col md:flex-row gap-4 items-center">
+             <select className="w-full md:w-auto bg-background border border-border px-4 py-3.5 rounded-xl focus:outline-none focus:border-primary text-foreground font-medium">
+                <option value="buy">I want to Buy</option>
+                <option value="rent">I want to Rent</option>
+             </select>
+             <select className="w-full md:w-auto bg-background border border-border px-4 py-3.5 rounded-xl focus:outline-none focus:border-primary text-foreground font-medium">
+                <option value="all">Property Type</option>
+                <option value="plot">Plots / Land</option>
+                <option value="villa">Villas / Houses</option>
+                <option value="flat">Flats / Apartments</option>
+             </select>
+             <input type="text" placeholder="Enter City, Locality, or Project" className="flex-1 w-full bg-background border border-border px-4 py-3.5 rounded-xl focus:outline-none focus:border-primary text-foreground font-medium placeholder:font-normal" />
+             <button type="submit" className="w-full md:w-auto bg-primary text-white font-bold px-8 py-3.5 rounded-xl hover:bg-primary-dark transition-colors shadow-sm">Search</button>
+           </form>
         </div>
-      </main>
+      </section>
+
+      {/* Category Strip */}
+      <section className="py-12 px-4 bg-background">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+            {['Plots & Land', 'Villas & Houses', 'Flats & Apartments', 'Rentals'].map((cat) => (
+              <div key={cat} className="bg-white rounded-2xl p-6 shadow-sm border border-border text-center hover:shadow-md transition-all cursor-pointer hover:border-primary group flex flex-col items-center justify-center min-h-[140px]">
+                <h3 className="font-bold text-lg md:text-xl text-foreground group-hover:text-primary transition-colors">{cat}</h3>
+                <p className="text-muted mt-2 text-sm opacity-0 group-hover:opacity-100 transition-opacity">Explore listings &rarr;</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <FeaturedProperties />
+      <HowItWorks />
+      <LocationSpotlight />
+      <RecentListings />
+      <Testimonials />
+
     </div>
   );
 }

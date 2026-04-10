@@ -1,0 +1,44 @@
+
+> searchbhoomi@0.1.0 lint
+> eslint
+
+
+C:\Users\sarva\zenox\searchbhoomi\components\Navbar.tsx
+  3:24  warning  'X' is defined but never used            @typescript-eslint/no-unused-vars
+  3:27  warning  'Building2' is defined but never used    @typescript-eslint/no-unused-vars
+  3:38  warning  'MapPin' is defined but never used       @typescript-eslint/no-unused-vars
+  3:52  warning  'Heart' is defined but never used        @typescript-eslint/no-unused-vars
+  3:59  warning  'Settings' is defined but never used     @typescript-eslint/no-unused-vars
+  3:69  warning  'LogOut' is defined but never used       @typescript-eslint/no-unused-vars
+  3:77  warning  'FileText' is defined but never used     @typescript-eslint/no-unused-vars
+  7:10  warning  'useAuth' is defined but never used      @typescript-eslint/no-unused-vars
+  8:10  warning  'signOutUser' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sarva\zenox\searchbhoomi\components\PropertyCard.tsx
+  3:10  warning  'cn' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sarva\zenox\searchbhoomi\components\admin\AdminSidebar.tsx
+  10:11  warning  'userData' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sarva\zenox\searchbhoomi\components\home\LocationSpotlight.tsx
+  2:10  warning  'ArrowRight' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sarva\zenox\searchbhoomi\components\property\DetailsTable.tsx
+  6:52  warning  '_' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sarva\zenox\searchbhoomi\components\property\SellerCard.tsx
+  1:10  warning  'User' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sarva\zenox\searchbhoomi\components\property\ShareButtons.tsx
+  3:36  warning  'Facebook' is defined but never used  @typescript-eslint/no-unused-vars
+  3:46  warning  'Twitter' is defined but never used   @typescript-eslint/no-unused-vars
+
+C:\Users\sarva\zenox\searchbhoomi\components\property\SimilarProperties.tsx
+  3:45  warning  'type' is defined but never used  @typescript-eslint/no-unused-vars
+  3:51  warning  'city' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\sarva\zenox\searchbhoomi\components\sell\StepLocation.tsx
+  4:20  warning  'useEffect' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 19 problems (0 errors, 19 warnings)
+
